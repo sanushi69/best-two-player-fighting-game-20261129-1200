@@ -1,0 +1,4 @@
+- **"Maksimalin"** = submit entry 1, analisis, perbaiki jadi entry 2; analisis entry 1 dan 2, perbaiki jadi entry 3. **Maksimal 3 entry per bounty** — ini instruksi gw, bukan batas platform (batas platform sekarang 40, lihat bagian 6).
+- Entry ke 2 atau ke 3 hanya boleh di submit jika hasilnya lebih baik dari entry sebelumnya yang sudah dikirim
+- **Sebelum membangun:** cek leaderboard dan analisis entry teratas — entry 1: top 10, entry 2: top 15, entry 3: top 20 (naik +5 tiap entry). Bangun dengan pelajaran itu.
+- **Target kualitas:** tiap entry harus masuk **top 10% peserta; minimal top 20%**. Lebih bagus dari top 10% lebih bagus lagi. Hitung cutoff-nya dari jumlah peserta dan skor/rank yang terlihat di leaderboard, lalu bangun entry yang mengalahkan cutoff top 10%.

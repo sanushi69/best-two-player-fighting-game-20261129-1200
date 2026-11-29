@@ -1,0 +1,55 @@
+{
+  "pairwise": {
+    "A": {
+      "wins": 10,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "B": {
+      "wins": 9,
+      "beats": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "C": {
+      "wins": 9,
+      "beats": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  },
+  "winner": "A",
+  "reasons": {
+    "A": "Most complete: explicit health bars, timer, best-of-3, hitstop, range-asymmetric zoner-vs-rushdown match-up, and clear KO finish.",
+    "B": "Strong original paper style and readable moves, but less explicit on health bars and round structure than A.",
+    "C": "Distinct silhouettes and grapple-vs-strike mind games, but lacks explicit block/health-bar detail compared with A."
+  },
+  "provider": "tokenrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free"
+}
