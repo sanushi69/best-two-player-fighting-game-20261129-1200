@@ -1,6 +1,8 @@
 # Tidepool Tussle — Pincer vs Inky
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7b4fd0)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/competitions/best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/sanushi69/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/competitions/best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/sanushi69/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/competitions/best-two-player-fighting-game-20261129-1200)
 
 An original two-player fighting game for the [make.fun bounty "Make the best two-player fighting game"](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200): **Pincer the boxing crab** vs **Inky the tentacle zoner**, duelling on a coral reef under the sea. Best of 3 rounds, 60 seconds a round, one keyboard.
 
