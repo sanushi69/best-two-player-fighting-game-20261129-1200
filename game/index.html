@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wayang Duel — Bayang vs Cahaya</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2a1a08; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #test-result { position: absolute; left: 8px; top: 8px; font: 12px monospace; color: #fff; background: rgba(0,0,0,.6); padding: 4px 8px; display: none; white-space: pre; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Wayang Duel: two shadow-puppet fighters, Bayang versus Cahaya, on a backlit linen screen"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<pre id="test-result"></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

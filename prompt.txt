@@ -1,0 +1,1 @@
+- **"Maksimalin"** = submit entry 1, analisis, perbaiki jadi entry 2; analisis entry 1 dan 2, perbaiki jadi entry 3. **Maksimal 3 entry per bounty** — ini instruksi gw, bukan batas platform (batas platform sekarang 40, lihat bagian 6).
